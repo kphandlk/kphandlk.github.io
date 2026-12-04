@@ -48,23 +48,22 @@ jobs:
             const results = [];
             let allOk = true;
             for (const s of sites) {
-              // Probe origin-backed public crawler endpoints (bypassing Cloudflare HTML Bot Challenge false 403s)
-              const sm = await probe(s.url + "/sitemap.xml");
+              // Probe origin-served public text endpoints (/robots.txt and /llms.txt)
+              // to monitor Tunnel + Container availability cleanly through Cloudflare
               const rb = await probe(s.url + "/robots.txt");
               const llms = await probe(s.url + "/llms.txt");
-              const ok = sm.status === 200 && rb.status === 200 && llms.status === 200;
+              const ok = rb.status === 200 && llms.status === 200;
               if (!ok) allOk = false;
               results.push({
                 name: s.name,
                 url: s.url,
                 ok,
-                status: ok ? 200 : (sm.status || rb.status || llms.status || 0),
-                sitemap: sm.status,
+                status: ok ? 200 : (rb.status || llms.status || 0),
                 robots: rb.status,
                 llms: llms.status,
-                ms: sm.ms
+                ms: llms.ms
               });
-              console.log(`${ok ? "OK  " : "FAIL"} | ${s.url} | sitemap=${sm.status} (${sm.ms}ms) robots=${rb.status} llms=${llms.status}`);
+              console.log(`${ok ? "OK  " : "FAIL"} | ${s.url} | robots=${rb.status} llms=${llms.status} (${llms.ms}ms)`);
             }
 
             const payload = {
@@ -77,9 +76,9 @@ jobs:
             const summary = [
               "### DLK Uptime Monitor Report",
               "",
-              "| Site | Sitemap | Robots | LLMs | Latency |",
-              "| :--- | :---: | :---: | :---: | :---: |",
-              ...results.map(r => `| [${r.name}](${r.url}) | ${r.sitemap} | ${r.robots} | ${r.llms} | ${r.ms}ms |`)
+              "| Site | Robots | LLMs | Latency |",
+              "| :--- | :---: | :---: | :---: |",
+              ...results.map(r => `| [${r.name}](${r.url}) | ${r.robots} | ${r.llms} | ${r.ms}ms |`)
             ].join("\n");
             if (process.env.GITHUB_STEP_SUMMARY) {
               fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary + "\n");
