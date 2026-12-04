@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hệ sinh thái Web &amp; Dịch vụ số Đắk Lắk — Phan Văn Khải (dlk.io.vn)</title>
+  <meta name="description" content="Cổng tổng hợp hệ sinh thái website tại Buôn Ma Thuột, Đắk Lắk: Xưởng in 3D BMT, DANN Perfume nước hoa chính hãng, BioCycle Tây Nguyên EUDR, Kỹ năng Đoàn - Hội, RELIEF GIS Demo và CNCTTĐT." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://kphandlk.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:title" content="Hệ sinh thái Web &amp; Dịch vụ số Đắk Lắk (dlk.io.vn)" />
+  <meta property="og:description" content="Khám phá 6 nền tảng web công nghệ, thương mại và cộng đồng tại Đắk Lắk cùng trạng thái vận hành trực tuyến." />
+  <meta property="og:url" content="https://kphandlk.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://kphandlk.github.io/#website",
+        "name": "Hệ sinh thái Web & Dịch vụ số Đắk Lắk — kphandlk",
+        "url": "https://kphandlk.github.io/",
+        "inLanguage": "vi-VN"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://kphandlk.github.io/#author",
+        "name": "Phan Văn Khải",
+        "url": "https://github.com/kphandlk",
+        "sameAs": [
+          "https://github.com/kphandlk",
+          "https://3d.dlk.io.vn/",
+          "https://perfume.dlk.io.vn/",
+          "https://biocycle.dlk.io.vn/",
+          "https://skill.dlk.io.vn/",
+          "https://relief.dlk.io.vn/",
+          "https://cncttdt.dlk.io.vn/"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Hệ sinh thái website dlk.io.vn",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "3D BMT — Xưởng in 3D Buôn Ma Thuột", "url": "https://3d.dlk.io.vn/" },
+          { "@type": "ListItem", "position": 2, "name": "DANN Perfume — Nước Hoa Chính Hãng Buôn Ma Thuột", "url": "https://perfume.dlk.io.vn/" },
+          { "@type": "ListItem", "position": 3, "name": "BioCycle Tây Nguyên — Kinh tế Tuần hoàn Sinh khối Đắk Lắk", "url": "https://biocycle.dlk.io.vn/" },
+          { "@type": "ListItem", "position": 4, "name": "Skill — Kỹ năng Đoàn - Hội & Ôn thi HLV Cấp I", "url": "https://skill.dlk.io.vn/" },
+          { "@type": "ListItem", "position": 5, "name": "RELIEF 2026 (Bản Demo) — Mô hình GIS Đắk Lắk", "url": "https://relief.dlk.io.vn/" },
+          { "@type": "ListItem", "position": 6, "name": "CNCTTĐT Đắk Lắk — Trợ lý Hành chính & Pháp luật", "url": "https://cncttdt.dlk.io.vn/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --err: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .container { max-width: 1080px; margin: 0 auto; padding: 48px 20px 64px; }
+    header { text-align: center; margin-bottom: 44px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(56, 189, 248, 0.12); color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+    }
+    h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin: 16px 0 12px; letter-spacing: -0.02em; }
+    .subtitle { max-width: 720px; margin: 0 auto; color: var(--muted); font-size: 1.05rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(17, 24, 39, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .tag { font-size: 12px; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+    .status-pill {
+      font-size: 12px; padding: 3px 10px; border-radius: 999px; font-weight: 600;
+      background: rgba(34, 197, 94, 0.14); color: var(--ok); border: 1px solid rgba(34, 197, 94, 0.3);
+      white-space: nowrap;
+    }
+    .status-pill.down { background: rgba(239, 68, 68, 0.14); color: var(--err); border-color: rgba(239, 68, 68, 0.3); }
+    h2 { margin: 10px 0 8px; font-size: 1.25rem; }
+    p { margin: 0 0 16px; color: var(--muted); font-size: 0.95rem; }
+    .card-links { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn {
+      display: inline-block; padding: 9px 15px; border-radius: 10px;
+      background: var(--accent); color: #0b1120; text-decoration: none;
+      font-weight: 700; font-size: 0.9rem;
+    }
+    .btn:hover { opacity: 0.92; }
+    .meta-link { color: var(--muted); font-size: 0.85rem; text-decoration: none; }
+    .meta-link:hover { color: var(--text); text-decoration: underline; }
+    footer {
+      margin-top: 52px; padding-top: 24px; border-top: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      color: var(--muted); font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Hệ sinh thái số Đắk Lắk · dlk.io.vn</span>
+      <h1>Các Nền tảng Web &amp; Dịch vụ số tại Buôn Ma Thuột, Đắk Lắk</h1>
+      <p class="subtitle">
+        Tổng hợp 6 ứng dụng web đang vận hành trên tên miền <strong>dlk.io.vn</strong> — từ Xưởng in 3D Buôn Ma Thuột,
+        Nước hoa Niche chính hãng đến Kinh tế tuần hoàn sinh khối EUDR, Kỹ năng Đoàn - Hội và bản đồ GIS.
+      </p>
+    </header>
+
+    <main class="grid">
+      <article class="card" data-site="https://3d.dlk.io.vn">
+        <div>
+          <div class="card-top">
+            <span class="tag">Thương mại · In 3D</span>
+            <span class="status-pill" data-status>Online</span>
+          </div>
+          <h2>3D BMT — Xưởng in 3D Buôn Ma Thuột</h2>
+          <p>Hơn 1.500 mẫu in 3D FDM/Resin đa màu, đồ trang trí, keycap, mô hình, nhựa in &amp; linh kiện chính hãng, nhận in file .STL/.3MF theo yêu cầu tại Đắk Lắk.</p>
+        </div>
+        <div class="card-links">
+          <a class="btn" href="https://3d.dlk.io.vn/">Truy cập 3d.dlk.io.vn</a>
+          <a class="meta-link" href="https://3d.dlk.io.vn/shop">Cửa hàng</a>
+          <a class="meta-link" href="https://3d.dlk.io.vn/custom">In theo yêu cầu</a>
+        </div>
+      </article>
+
+      <article class="card" data-site="https://perfume.dlk.io.vn">
+        <div>
+          <div class="card-top">
+            <span class="tag">Thương mại · Nước hoa</span>
+            <span class="status-pill" data-status>Online</span>
+          </div>
+          <h2>DANN Perfume — Nước Hoa Chính Hãng Buôn Ma Thuột</h2>
+          <p>Phân phối nước hoa Niche &amp; Designer chính hãng tại Buôn Ma Thuột, Đắk Lắk. Tích hợp trắc nghiệm chọn mùi hương (Fragrance Quiz) và phòng thử hương VIP.</p>
+        </div>
+        <div class="card-links">
+          <a class="btn" href="https://perfume.dlk.io.vn/">Truy cập perfume.dlk.io.vn</a>
+          <a class="meta-link" href="https://perfume.dlk.io.vn/shop.html">Sản phẩm</a>
+          <a class="meta-link" href="https://perfume.dlk.io.vn/fragrance-quiz.html">Chọn hương</a>
+        </div>
+      </article>
+
+      <article class="card" data-site="https://biocycle.dlk.io.vn">
+        <div>
+          <div class="card-top">
+            <span class="tag">Nông nghiệp · EUDR</span>
+            <span class="status-pill" data-status>Online</span>
+          </div>
+          <h2>BioCycle Tây Nguyên — Kinh tế Tuần hoàn Sinh khối</h2>
+          <p>Hạ tầng số điều phối phụ phẩm nông nghiệp (vỏ cà phê, vỏ sầu riêng, Biochar) trên 102 Xã/Phường tỉnh Đắk Lắk, tối ưu xe chiều về và cấp Hộ chiếu số DPP chuẩn EUDR.</p>
+        </div>
+        <div class="card-links">
+          <a class="btn" href="https://biocycle.dlk.io.vn/">Truy cập biocycle.dlk.io.vn</a>
+          <a class="meta-link" href="https://biocycle.dlk.io.vn/marketplace">Sàn sinh khối</a>
+          <a class="meta-link" href="https://biocycle.dlk.io.vn/map">Bản đồ 102 xã</a>
+        </div>
+      </article>
+
+      <article class="card" data-site="https://skill.dlk.io.vn">
+        <div>
+          <div class="card-top">
+            <span class="tag">Giáo dục · Cộng đồng</span>
+            <span class="status-pill" data-status>Online</span>
+          </div>
+          <h2>Skill — Kỹ năng Đoàn - Hội &amp; Ôn thi HLV Cấp I</h2>
+          <p>Kho tra cứu 46 kỹ năng thực địa (nút dây, còi Morse, cờ Semaphore, sơ cấp cứu), 17 bộ đề thi thử Trại Nguyễn Chí Thanh, thẻ ghi nhớ và 31 prompt AI chuyên biệt.</p>
+        </div>
+        <div class="card-links">
+          <a class="btn" href="https://skill.dlk.io.vn/">Truy cập skill.dlk.io.vn</a>
+          <a class="meta-link" href="https://skill.dlk.io.vn/bai-test">Đề thi thử</a>
+          <a class="meta-link" href="https://skill.dlk.io.vn/prompts">Prompt AI</a>
+        </div>
+      </article>
+
+      <article class="card" data-site="https://relief.dlk.io.vn">
+        <div>
+          <div class="card-top">
+            <span class="tag">GIS · Mô phỏng</span>
+            <span class="status-pill" data-status>Online</span>
+          </div>
+          <h2>RELIEF 2026 (Bản Demo) — Mô hình GIS Đắk Lắk</h2>
+          <p>Nguyên mẫu kỹ thuật bản đồ GIS mô phỏng cảnh báo rủi ro thiên tai, điểm sơ tán và điều phối cứu trợ trên địa bàn 102 Xã/Phường tỉnh Đắk Lắk.</p>
+        </div>
+        <div class="card-links">
+          <a class="btn" href="https://relief.dlk.io.vn/">Truy cập relief.dlk.io.vn</a>
+          <a class="meta-link" href="https://relief.dlk.io.vn/?view=map">Bản đồ GIS</a>
+        </div>
+      </article>
+
+      <article class="card" data-site="https://cncttdt.dlk.io.vn">
+        <div>
+          <div class="card-top">
+            <span class="tag">Hành chính · Tra cứu</span>
+            <span class="status-pill" data-status>Online</span>
+          </div>
+          <h2>CNCTTĐT Đắk Lắk — Trợ lý Hành chính &amp; Pháp luật</h2>
+          <p>Nền tảng hỗ trợ tra cứu văn bản pháp luật, quy trình hành chính công, chuẩn hóa thể thức Nghị định 30/2020/NĐ-CP và trợ lý số tại tỉnh Đắk Lắk.</p>
+        </div>
+        <div class="card-links">
+          <a class="btn" href="https://cncttdt.dlk.io.vn/">Truy cập cncttdt.dlk.io.vn</a>
+        </div>
+      </article>
+    </main>
+
+    <footer>
+      <div>© 2026 Phan Văn Khải · <a href="https://github.com/kphandlk">github.com/kphandlk</a></div>
+      <div id="last-checked">Giám sát tự động bởi GitHub Actions</div>
+    </footer>
+  </div>
+
+  <script>
+    fetch('./status.json', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (!data || !Array.isArray(data.sites)) return;
+        const map = new Map(data.sites.map((s) => [s.url, s]));
+        document.querySelectorAll('.card[data-site]').forEach((card) => {
+          const item = map.get(card.getAttribute('data-site'));
+          const pill = card.querySelector('[data-status]');
+          if (!item || !pill) return;
+          if (item.ok) {
+            pill.textContent = `200 OK · ${item.ms}ms`;
+            pill.classList.remove('down');
+          } else {
+            pill.textContent = `Lỗi (${item.status || 'ERR'})`;
+            pill.classList.add('down');
+          }
+        });
+        if (data.checkedAt) {
+          const el = document.getElementById('last-checked');
+          if (el) el.textContent = `Cập nhật trạng thái: ${data.checkedAt}`;
+        }
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
