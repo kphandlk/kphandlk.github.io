@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T13:52:16.103Z",
+  "checkedAt": "2026-12-04T13:53:01.662Z",
   "allOk": false,
   "sites": [
     {
@@ -7,54 +7,60 @@
       "url": "https://3d.dlk.io.vn",
       "ok": false,
       "status": 403,
-      "sitemap": 200,
+      "sitemap": 403,
       "robots": 200,
-      "ms": 362
+      "llms": 200,
+      "ms": 491
     },
     {
       "name": "DANN Perfume",
       "url": "https://perfume.dlk.io.vn",
       "ok": false,
       "status": 403,
-      "sitemap": 200,
+      "sitemap": 403,
       "robots": 200,
-      "ms": 357
+      "llms": 200,
+      "ms": 281
     },
     {
       "name": "BioCycle Tây Nguyên",
       "url": "https://biocycle.dlk.io.vn",
       "ok": false,
       "status": 403,
-      "sitemap": 200,
+      "sitemap": 403,
       "robots": 200,
-      "ms": 266
+      "llms": 200,
+      "ms": 256
     },
     {
       "name": "Skill Đoàn - Hội",
       "url": "https://skill.dlk.io.vn",
       "ok": false,
       "status": 403,
-      "sitemap": 200,
+      "sitemap": 403,
       "robots": 200,
-      "ms": 313
+      "llms": 200,
+      "ms": 253
     },
     {
       "name": "RELIEF 2026 (Demo)",
       "url": "https://relief.dlk.io.vn",
       "ok": false,
       "status": 403,
-      "sitemap": 200,
+      "sitemap": 403,
       "robots": 200,
-      "ms": 504
+      "llms": 200,
+      "ms": 286
     },
     {
       "name": "CNCTTĐT Đắk Lắk",
       "url": "https://cncttdt.dlk.io.vn",
       "ok": false,
       "status": 403,
-      "sitemap": 200,
+      "sitemap": 403,
       "robots": 200,
-      "ms": 294
+      "llms": 200,
+      "ms": 48
     }
   ]
 }
