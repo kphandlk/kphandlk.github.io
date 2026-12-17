@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-17T06:55:25.152Z",
-  "allOk": false,
+  "checkedAt": "2026-12-17T14:01:41.716Z",
+  "allOk": true,
   "sites": [
     {
       "name": "3D BMT",
@@ -9,7 +9,7 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 476
+      "ms": 707
     },
     {
       "name": "DANN Perfume",
@@ -18,7 +18,7 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 322
+      "ms": 557
     },
     {
       "name": "BioCycle Tây Nguyên",
@@ -27,7 +27,7 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 970
+      "ms": 1092
     },
     {
       "name": "Skill Đoàn - Hội",
@@ -36,16 +36,16 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 172
+      "ms": 233
     },
     {
       "name": "RELIEF 2026 (Demo)",
       "url": "https://relief.dlk.io.vn",
-      "ok": false,
+      "ok": true,
       "status": 200,
       "robots": 200,
-      "llms": 503,
-      "ms": 872
+      "llms": 200,
+      "ms": 665
     },
     {
       "name": "CNCTTĐT Đắk Lắk",
@@ -54,7 +54,7 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 812
+      "ms": 887
     }
   ]
 }
