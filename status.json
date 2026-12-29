@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T02:13:18.436Z",
+  "checkedAt": "2026-12-29T10:32:01.962Z",
   "allOk": true,
   "sites": [
     {
@@ -9,7 +9,7 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 322
+      "ms": 299
     },
     {
       "name": "DANN Perfume",
@@ -18,7 +18,7 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 440
+      "ms": 350
     },
     {
       "name": "BioCycle Tây Nguyên",
@@ -27,7 +27,7 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 813
+      "ms": 1234
     },
     {
       "name": "Skill Đoàn - Hội",
@@ -36,7 +36,7 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 166
+      "ms": 102
     },
     {
       "name": "RELIEF 2026 (Demo)",
@@ -45,7 +45,7 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 669
+      "ms": 909
     },
     {
       "name": "CNCTTĐT Đắk Lắk",
@@ -54,7 +54,7 @@
       "status": 200,
       "robots": 200,
       "llms": 200,
-      "ms": 280
+      "ms": 736
     }
   ]
 }
